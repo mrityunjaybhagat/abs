@@ -1,1 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ampere Building Services Private Limited — MEP project engineering, HVAC, electrical contracting, fire fighting, plumbing, facility management and data centre solutions.">
+<title>Ampere Building Services Pvt. Ltd. | MEP Engineering</title>
+<style>
+:root{
+  --brand:#2879ba;
+  --brand-dark:#15527f;
+  --ink:#17212b;
+  --muted:#65717d;
+  --paper:#fff;
+  --warm:#f5f1e8;
+  --ice:#eef7fb;
+  --amber:#e3a229;
+  --green:#4f8b68;
+  --coral:#d66b54;
+  --slate:#40566a;
+  --line:#e5e8eb;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1180px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:14px}
+.logo img{width:82px;height:62px;object-fit:contain}
+.logo-copy strong{display:block;font-size:1rem;line-height:1.2}.logo-copy span{font-size:.76rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+nav{display:flex;align-items:center;gap:25px;font-size:.9rem;font-weight:700}
+nav a:hover{color:var(--brand)}
+.nav-cta{padding:10px 15px;background:var(--ink);color:#fff;border-radius:9px}
 
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#f9fbfc 0%,#f4f8fa 55%,#edf5f8 100%)}
+.hero-grid{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:60px;padding:70px 0}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--brand-dark);font-size:.78rem;font-weight:850;text-transform:uppercase;letter-spacing:.14em;margin-bottom:18px}
+.kicker:before{content:"";width:34px;height:3px;background:var(--amber);border-radius:3px}
+h1{font-size:clamp(3.2rem,6.6vw,6.6rem);line-height:.92;letter-spacing:-.055em;max-width:830px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero-copy>p{max-width:700px;color:var(--muted);font-size:1.12rem;margin-top:26px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 18px;border-radius:10px;font-weight:800;border:1px solid var(--line)}
+.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn.light{background:#fff}
+.hero-art{position:relative;min-height:500px;display:grid;place-items:center}
+.building{width:min(460px,90%);aspect-ratio:1/.88;position:relative;background:#fff;border-radius:28px;box-shadow:0 30px 80px rgba(31,70,96,.13);overflow:hidden;border:1px solid #e5edf2}
+.building:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,transparent 48%,rgba(40,121,186,.08) 48%)}
+.skyline{position:absolute;inset:42px 42px 88px;display:flex;align-items:flex-end;gap:12px}
+.tower{flex:1;background:linear-gradient(180deg,#486879,#223c4d);border-radius:6px 6px 0 0;position:relative}
+.tower:nth-child(1){height:56%}.tower:nth-child(2){height:78%;background:linear-gradient(180deg,#2d7eb8,#1c557d)}.tower:nth-child(3){height:92%}.tower:nth-child(4){height:66%;background:linear-gradient(180deg,#c68a2b,#8b5f1d)}
+.tower:after{content:"";position:absolute;inset:14px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.55) 0 4px,transparent 4px 18px)}
+.art-label{position:absolute;left:32px;bottom:28px;font-weight:850;font-size:1.05rem}.art-label span{display:block;font-size:.76rem;color:var(--muted);font-weight:600;margin-top:3px}
+.float{position:absolute;padding:11px 15px;border-radius:12px;background:#fff;box-shadow:0 14px 35px rgba(31,70,96,.12);font-size:.8rem;font-weight:800;border:1px solid #e7edf1}
+.f1{top:45px;right:-12px;color:var(--coral)}.f2{bottom:78px;left:-18px;color:var(--green)}
+
+section{padding:90px 0}.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;color:var(--brand);font-weight:850;margin-bottom:10px}
+h2{font-size:clamp(2.1rem,4vw,3.8rem);line-height:1.05;letter-spacing:-.04em;margin-bottom:18px}.lead{font-size:1.05rem;color:var(--muted);max-width:760px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.logo-panel{background:var(--warm);border-radius:26px;padding:48px;min-height:420px;display:grid;place-items:center;position:relative;overflow:hidden}
+.logo-panel:after{content:"Modern • Professional • Reliable";position:absolute;bottom:28px;font-size:.78rem;text-transform:uppercase;letter-spacing:.14em;color:#6e6a61;font-weight:800}
+.logo-panel img{width:min(420px,90%);mix-blend-mode:multiply}
+.about-copy p{color:var(--muted);margin-top:15px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.fact{padding:18px;border-top:3px solid var(--brand);background:#fafbfc}.fact:nth-child(2){border-color:var(--amber)}.fact:nth-child(3){border-color:var(--green)}
+.fact strong{display:block;font-size:1.05rem}.fact span{font-size:.8rem;color:var(--muted)}
+
+.services{background:#f7f8f8}
+.section-top{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:27px;min-height:280px;transition:.2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 45px rgba(27,48,64,.08)}
+.ico{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;margin-bottom:21px}
+.ico svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.c1 .ico{background:#e9f4fb;color:var(--brand)}.c2 .ico{background:#fff3dc;color:#b47711}.c3 .ico{background:#fdecea;color:var(--coral)}
+.c4 .ico{background:#e9f4ed;color:var(--green)}.c5 .ico{background:#edf0f4;color:var(--slate)}.c6 .ico{background:#f1eafa;color:#7956a8}
+.card h3{font-size:1.15rem;margin-bottom:10px}.card p{color:var(--muted);font-size:.94rem}
+
+.sectors{background:#17212b;color:#fff}
+.sectors .eyebrow{color:#9ec9e7}.sectors .lead{color:#b9c4cd}
+.sector-row{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:#34404a;margin-top:38px;border:1px solid #34404a}
+.sector{background:#17212b;padding:28px 18px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.sector span{font-size:2rem;color:var(--amber)}.sector strong{font-size:.93rem}
+
+.vision-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}
+.quote{font-size:clamp(2rem,3.7vw,3.4rem);line-height:1.08;letter-spacing:-.035em;color:var(--brand-dark)}
+.quote:before{content:"“";display:block;color:var(--amber);font-size:5rem;line-height:.6;margin-bottom:16px}
+.pillars{display:grid;gap:14px}.pillar{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:21px;border:1px solid var(--line);border-radius:16px}
+.num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--ice);color:var(--brand);font-weight:900}.pillar p{color:var(--muted);font-size:.93rem;margin-top:5px}
+
+.contact{background:var(--warm)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}
+.contact-card{background:#fff;border-radius:24px;padding:34px;border:1px solid #e6e1d6}
+.contact-item{display:grid;grid-template-columns:46px 1fr;gap:15px;padding:17px 0;border-bottom:1px solid var(--line)}
+.contact-item:last-child{border:0}.contact-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--ice);color:var(--brand)}
+.contact-icon svg{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:2}
+.contact-item small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:.68rem;font-weight:800;margin-bottom:3px}
+.contact-item strong,.contact-item a{font-size:.96rem}
+.contact-note{padding:34px;display:flex;flex-direction:column;justify-content:center}
+.contact-note h2{max-width:650px}.contact-note p{color:var(--muted);max-width:620px}
+.badge{display:inline-flex;width:max-content;margin-top:22px;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid #e6e1d6;color:var(--brand-dark);font-size:.78rem;font-weight:800}
+
+footer{background:#111a22;color:#aeb9c2;padding:28px 0}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem}.footer strong{color:#fff}
+
+@media(max-width:900px){
+ nav{display:none}.hero-grid,.about-grid,.vision-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{padding:60px 0}.hero-art{min-height:420px}.cards{grid-template-columns:1fr 1fr}.sector-row{grid-template-columns:1fr 1fr}.section-top{display:block}.section-top .lead{margin-top:15px}
+}
+@media(max-width:600px){
+ .logo-copy span{display:none}.cards{grid-template-columns:1fr}.facts{grid-template-columns:1fr}.sector-row{grid-template-columns:1fr}.hero-art{min-height:350px}.building{width:95%}.float{display:none}section{padding:68px 0}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top">
+   <img src="abs-logo.jpg" alt="ABS logo">
+   <div class="logo-copy"><strong>Ampere Building Services Pvt. Ltd.</strong><span>Modern • Professional • Reliable</span></div>
+  </a>
+  <nav>
+   <a href="#about">About</a><a href="#services">Services</a><a href="#sectors">Sectors</a><a href="#vision">Vision</a><a class="nav-cta" href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="kicker">MEP Projects &amp; Engineering Services</div>
+   <h1>Engineering the <em>systems</em> behind better buildings.</h1>
+   <p>Ampere Building Services delivers turnkey MEP solutions across electrical contracting, HVAC, fire fighting &amp; plumbing, facility management and data-centre infrastructure.</p>
+   <div class="actions"><a class="btn primary" href="#services">Explore Services →</a><a class="btn light" href="#contact">Contact ABS</a></div>
+  </div>
+  <div class="hero-art">
+   <div class="building">
+    <div class="skyline"><div class="tower"></div><div class="tower"></div><div class="tower"></div><div class="tower"></div></div>
+    <div class="art-label">Integrated MEP Engineering<span>Design • Execute • Operate • Maintain</span></div>
+   </div>
+   <div class="float f1">Fire &amp; Life Safety</div>
+   <div class="float f2">Facility Management</div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap about-grid">
+  <div class="logo-panel"><img src="abs-logo.jpg" alt="Ampere Building Services"></div>
+  <div class="about-copy">
+   <div class="eyebrow">About ABS</div>
+   <h2>Built in Kolkata. Focused on engineering delivery.</h2>
+   <p>Established in 2021, Ampere Building Services Private Limited is an MEP project and services company offering complete turnkey solutions. The business started from Kolkata with a focus on expanding its presence across Eastern India.</p>
+   <p>ABS brings together professionals with industry experience to support project execution, operations and maintenance across complex building and engineering environments.</p>
+   <div class="facts">
+    <div class="fact"><strong>Established 2021</strong><span>MEP projects &amp; services</span></div>
+    <div class="fact"><strong>20+ Years</strong><span>Cumulative expert leadership experience</span></div>
+    <div class="fact"><strong>East India</strong><span>Core regional focus</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="section-top">
+   <div><div class="eyebrow">Our Specialization</div><h2>One partner for critical building systems.</h2></div>
+   <p class="lead">ABS combines project engineering with operation and maintenance capability across core MEP and facility systems.</p>
+  </div>
+  <div class="cards">
+   <article class="card c1"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 21V8l8-5 8 5v13"/><path d="M8 21v-6h8v6"/><path d="M8 10h.01M12 10h.01M16 10h.01"/></svg></div><h3>Electrical Contracting</h3><p>Design-based project jobs plus operation and routine maintenance of substations, transformers, HT/LT panels, lighting and DG sets.</p></article>
+   <article class="card c2"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><path d="M6 6l12 12M18 6 6 18"/><circle cx="12" cy="12" r="8"/></svg></div><h3>HVAC</h3><p>In-house capability for designing, executing and maintaining central and packaged air-conditioning systems, including retrofit and preventive maintenance.</p></article>
+   <article class="card c3"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 22s7-4 7-11V5l-7-3-7 3v6c0 7 7 11 7 11z"/><path d="M9 13c0-2 3-3 3-6 2 2 4 4 3 7-1 2-2 3-3 3-2 0-3-2-3-4z"/></svg></div><h3>Fire Fighting &amp; Plumbing</h3><p>Design, execution and maintenance of fire pump houses, hydrant and sprinkler systems, alarms, foam systems, gas detection and suppression systems.</p></article>
+   <article class="card c4"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10h16v10"/><path d="M7 10V6h10v4"/><path d="M8 14h2M14 14h2M8 17h2M14 17h2"/></svg></div><h3>Facility Management</h3><p>Integrated facility support focused on operational efficiency, productivity, risk management, compliance, sustainability and security.</p></article>
+   <article class="card c5"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="6" rx="1"/><rect x="4" y="15" width="16" height="6" rx="1"/><path d="M8 6h.01M8 18h.01M12 9v6"/></svg></div><h3>Data Centre Solutions</h3><p>Engineering support for the building and infrastructure systems that underpin reliable data-centre environments.</p></article>
+   <article class="card c6"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 17h16M6 17V7h12v10"/><path d="M8 10h8M8 13h8"/><circle cx="8" cy="20" r="1"/><circle cx="16" cy="20" r="1"/></svg></div><h3>Railway Services</h3><p>Railway-related contracting forms part of ABS's service portfolio, with RMPU escorting and maintenance identified in its project roadmap.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="sectors" id="sectors">
+ <div class="wrap">
+  <div class="eyebrow">Industries We Serve</div>
+  <h2>Engineering for demanding environments.</h2>
+  <p class="lead">ABS identifies these sectors among its key project and service markets.</p>
+  <div class="sector-row">
+   <div class="sector"><span>01</span><strong>Industrial Projects</strong></div>
+   <div class="sector"><span>02</span><strong>Hospitals</strong></div>
+   <div class="sector"><span>03</span><strong>Indian Railway</strong></div>
+   <div class="sector"><span>04</span><strong>Airports</strong></div>
+   <div class="sector"><span>05</span><strong>Pharma Industry</strong></div>
+  </div>
+ </div>
+</section>
+
+<section id="vision">
+ <div class="wrap vision-grid">
+  <div>
+   <div class="eyebrow">Our Vision</div>
+   <div class="quote">Delight our customers through relentless delivery of world-class service.</div>
+  </div>
+  <div class="pillars">
+   <div class="pillar"><div class="num">01</div><div><h3>End-to-End Solution Provider</h3><p>Bring mechanical, electrical and embedded engineering disciplines together around practical project outcomes.</p></div></div>
+   <div class="pillar"><div class="num">02</div><div><h3>Experienced Delivery</h3><p>Build delivery around competent professionals, domain knowledge and accountable execution.</p></div></div>
+   <div class="pillar"><div class="num">03</div><div><h3>Customer-Centricity</h3><p>Focus on customer requirements, dependable service and long-term relationships.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap contact-grid">
+  <div class="contact-card">
+   <div class="eyebrow">Contact</div>
+   <div class="contact-item">
+    <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="m4 6 8 6 8-6"/></svg></div>
+    <div><small>Email</small><a href="mailto:mrinalsarkar@amperebs.com">mrinalsarkar@amperebs.com</a></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2"/></svg></div>
+    <div><small>Office</small><strong>13th Floor, Bengal Eco Intelligent Park, EM Bypass Road, Salt Lake City, Sector V, Kolkata – 700091, West Bengal, India</strong></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 19h16M6 19V8l6-4 6 4v11"/><path d="M9 19v-5h6v5"/></svg></div>
+    <div><small>Company</small><strong>Ampere Building Services Private Limited</strong></div>
+   </div>
+  </div>
+  <div class="contact-note">
+   <div class="eyebrow">Modern • Professional • Reliable</div>
+   <h2>Let’s engineer your next project.</h2>
+   <p>For MEP projects, electrical contracting, HVAC, fire fighting &amp; plumbing, facility management or related engineering requirements, connect with Ampere Building Services.</p>
+   <span class="badge">Full corporate website coming soon</span>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap footer"><div>© 2026 <strong>Ampere Building Services Private Limited</strong>. All rights reserved.</div><div>MEP Projects • Engineering • O&amp;M</div></div></footer>
+</body>
+</html>
