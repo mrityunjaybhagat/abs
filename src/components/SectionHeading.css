@@ -1,0 +1,9 @@
+.section-heading { max-width: 640px; margin-bottom: var(--sp-7); }
+.section-heading--center { margin-inline: auto; text-align: center; }
+.section-heading__lede {
+  margin-top: var(--sp-4);
+  font-size: var(--fs-body-lg);
+  color: var(--ink-soft);
+  max-width: 56ch;
+}
+.section-heading--center .section-heading__lede { margin-inline: auto; }

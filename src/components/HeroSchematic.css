@@ -1,0 +1,42 @@
+.hero-schematic {
+  width: 100%;
+  height: auto;
+  max-width: 480px;
+}
+
+.hs-line {
+  fill: none;
+  stroke: #16324D;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hs-shell { stroke: #16324D; stroke-width: 2; }
+.hs-floor { stroke: #A9B7C1; stroke-width: 1.2; }
+.hs-accent { stroke: #2272B9; }
+.hs-brand { stroke: #2272B9; }
+.hs-fire { stroke: #E29A3C; }
+.hs-node { fill: #2272B9; stroke: none; }
+.hs-node--fire { fill: #E29A3C; }
+
+.hero-schematic .hs-line {
+  stroke-dasharray: 1400;
+  stroke-dashoffset: 1400;
+  animation: hs-draw 2.2s var(--ease, ease-out) forwards;
+}
+.hero-schematic .hs-node {
+  opacity: 0;
+  animation: hs-fade 0.6s ease-out 1.6s forwards;
+}
+
+@keyframes hs-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes hs-fade {
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-schematic .hs-line { stroke-dashoffset: 0; animation: none; }
+  .hero-schematic .hs-node { opacity: 1; animation: none; }
+}

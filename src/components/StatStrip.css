@@ -1,0 +1,21 @@
+.stat-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--sp-6);
+  padding-top: var(--sp-7);
+  margin-top: var(--sp-7);
+  border-top: 1px solid var(--line-on-dark, var(--line));
+}
+.stat-strip__item { display: flex; flex-direction: column; gap: var(--sp-2); }
+.stat-strip__value {
+  font-family: var(--font-mono);
+  font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem);
+  font-weight: 500;
+  color: var(--brand);
+}
+.section--dark .stat-strip__value { color: #7FB4E0; }
+.stat-strip__label {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  max-width: 20ch;
+}

@@ -1,0 +1,16 @@
+.services-hero { padding-bottom: 0; }
+.services-list { padding-top: var(--sp-6); }
+
+.services-future { grid-template-columns: repeat(2, 1fr); }
+.services-future__card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-7);
+}
+.services-future__card svg { color: var(--brand); margin-bottom: var(--sp-4); }
+.services-future__card h5 { font-size: 1.15rem; margin-bottom: var(--sp-2); }
+
+@media (max-width: 760px) {
+  .services-future { grid-template-columns: 1fr; }
+}

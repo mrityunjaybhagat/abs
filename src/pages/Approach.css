@@ -1,0 +1,10 @@
+.approach-hero { padding-bottom: 0; }
+.approach-hero__grid { max-width: 760px; }
+.approach-hero__copy h1 { margin-top: var(--sp-3); font-size: var(--fs-h2); }
+.approach-hero__copy p { margin-top: var(--sp-5); font-size: var(--fs-body-lg); max-width: 60ch; }
+
+.approach-pillars { grid-template-columns: repeat(3, 1fr); }
+
+@media (max-width: 900px) {
+  .approach-pillars { grid-template-columns: 1fr; }
+}
